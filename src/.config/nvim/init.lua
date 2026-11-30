@@ -7,6 +7,7 @@ do
         Plug("APZelos/blamer.nvim")
         Plug("AndrewRadev/linediff.vim")
         Plug("airblade/vim-gitgutter")
+        Plug("cue-lang/vim-cue")
         Plug("dense-analysis/ale")
         Plug("godlygeek/tabular")
         Plug("gregsexton/MatchTag")
