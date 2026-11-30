@@ -130,6 +130,10 @@ augroup end
         endfor
     endfor
 
+    # Sub-hunk diff reconciliation
+    vnoremap dp :diffput<CR>
+    vnoremap do :diffget<CR>
+
     # Easing these until C-p takes already-typed text into account.
     cunmap <Up>
     cunmap <Down>
