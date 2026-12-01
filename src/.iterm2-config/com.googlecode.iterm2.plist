@@ -44,6 +44,10 @@ The script should do this: \(ai.prompt)</string>
 	<integer>32768</integer>
 	<key>AitermURL</key>
 	<string>https://api.openai.com/v1/responses</string>
+	<key>BootstrapDaemon</key>
+	<false/>
+	<key>ClaudeCodeWorkgroupUpsellSuppressed</key>
+	<true/>
 	<key>Default Bookmark Guid</key>
 	<string>EDFCA3ED-21CF-4897-B37B-E94E4236200C</string>
 	<key>DimInactiveSplitPanes</key>
@@ -72,7 +76,7 @@ The script should do this: \(ai.prompt)</string>
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xd-0x20000-0x24</key>
+		<key>0xd-0x20000-0x24-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>12</integer>
@@ -525,7 +529,7 @@ The script should do this: \(ai.prompt)</string>
 			<key>Send Terminal Generated Alerts</key>
 			<false/>
 			<key>Session Close Undo Timeout</key>
-			<integer>1</integer>
+			<integer>0</integer>
 			<key>Shortcut</key>
 			<string></string>
 			<key>Show Mark Indicators</key>
