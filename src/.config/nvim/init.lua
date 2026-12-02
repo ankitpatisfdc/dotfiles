@@ -119,8 +119,8 @@ do
     end
 
     -- Sub-hunk diff reconciliation
-    vim.keymap.set('v', 'dp', ':diffput<CR>')
-    vim.keymap.set('v', 'do', ':diffget<CR>')
+    vim.keymap.set("v", "dp", ":diffput<CR>")
+    vim.keymap.set("v", "do", ":diffget<CR>")
 
     -- Easing these until C-p takes already-typed text into account.
     vim.api.nvim_del_keymap("c", "<Up>")
