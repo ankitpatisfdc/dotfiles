@@ -32,6 +32,7 @@ set nocompatible
         sh:         ['shfmt'             ],
         sql:        ['sqlfluff'          ],
         terraform:  ['terraform'         ],
+        toml:       ['tombi_format'      ],
         typescript: ['prettier'          ],
         xml:        ['xmllint'           ],
         yaml:       ['prettier'          ],
