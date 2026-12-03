@@ -1,0 +1,13 @@
+toml-version = "v1.1.0"
+
+[lsp]
+code-action.enabled = false
+completion.enabled = false
+diagnostic.enabled = false
+document-link.enabled = false
+formatting.enabled = false
+goto-declaration.enabled = false
+goto-definition.enabled = false
+goto-type-definition.enabled = false
+hover.enabled = false
+workspace-diagnostic.enabled = false
