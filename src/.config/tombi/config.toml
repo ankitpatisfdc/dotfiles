@@ -11,3 +11,11 @@ goto-definition.enabled = false
 goto-type-definition.enabled = false
 hover.enabled = false
 workspace-diagnostic.enabled = false
+
+[[schemas]]
+path = "any.schema.json"
+include = ["*.toml"]
+
+[[schemas.overrides]]
+targets = ["", "*", "*.*", "*.*.*", "*.*.*.*", "*.*.*.*.*"]
+format.rules.table-keys-order = "ascending"
