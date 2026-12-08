@@ -1,0 +1,23 @@
+# name: black
+# description: minimal black background with bright foreground
+# author: ankitpati
+# bundled: false
+
+chroma-style = github-dark
+color-accent = #ffffff
+color-border = #555555
+color-normal = #ffffff
+color-muted = #555555
+color-selected-fg = #000000
+color-selected-bg = #ffffff
+color-annotation = #ffff00
+color-cursor-fg = #ffffff
+color-add-fg = #ffffff
+color-add-bg = #005500
+color-remove-fg = #ffffff
+color-remove-bg = #550000
+color-modify-fg = #ffffff
+color-modify-bg = #555500
+color-status-fg = #ffffff
+color-search-fg = #ffffff
+color-search-bg = #0000ff
