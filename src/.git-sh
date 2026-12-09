@@ -51,6 +51,21 @@ function gitsh_load_aliases {
     done
 }
 
+function gitsh_load_shell_aliases {
+    local -rA alias_configs=(
+        [rd]='revdiff'
+        [rt]='revdiff --staged'
+    )
+
+    local gitsh_alias
+    for gitsh_alias in "${!alias_configs[@]}"
+    do
+        local invocation=${alias_configs[$gitsh_alias]}
+        local subcommand=${invocation%% *}
+        alias "$gitsh_alias"="$invocation"
+    done
+}
+
 function gitsh_load_completions {
     local -rA completion_configs=(
         [add]='a'
@@ -334,6 +349,9 @@ function gitsh_main {
 
     gitsh_load_aliases
     unset -f gitsh_load_aliases
+
+    gitsh_load_shell_aliases
+    unset -f gitsh_load_shell_aliases
 
     gitsh_load_completions
     unset -f gitsh_load_completions
