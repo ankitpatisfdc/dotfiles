@@ -53,8 +53,8 @@ function gitsh_load_aliases {
 
 function gitsh_load_shell_aliases {
     local -rA alias_configs=(
-        [rd]='revdiff'
-        [rt]='revdiff --staged'
+        [rd]='revdiff --vim-motion'
+        [rt]='revdiff --staged --vim-motion'
     )
 
     local gitsh_alias
