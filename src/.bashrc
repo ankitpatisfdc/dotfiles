@@ -570,10 +570,7 @@ function git_root {
         return
     fi
 
-    if ! cd -- "$git_top_level"
-    then
-        exit $?
-    fi
+    cd -- "$git_top_level"
 }
 
 function main {
